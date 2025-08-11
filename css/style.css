@@ -1,0 +1,168 @@
+/* ESTILOS GERAIS E RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que padding e borda não aumentem o tamanho do elemento */
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #333;
+}
+
+/* CONTAINER PARA O CABEÇALHO */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* CABEÇALHO (HEADER) */
+header {
+    background-color: rgba(12, 12, 12, 0.7); /* Fundo escuro com transparência */
+    padding: 15px 0;
+    position: fixed; /* Deixa o menu fixo no topo */
+    width: 110%;
+    top: 0;
+    z-index: 1000; /* Garante que o header fique na frente de outros elementos */
+    backdrop-filter: blur(5px); /* Efeito de desfoque no fundo do menu */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e65b81
+    ; /* Tom de rosa/vermelho do logo */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #e65b89;
+}
+
+.botao-pedido {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 8px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.botao-pedido:hover {
+    background-color: #fff;
+    color: #111;
+}
+
+
+/* SEÇÃO PRINCIPAL (HERO) */
+.hero {
+    /* Camada escura sobre a imagem para melhorar a leitura do texto */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../imagens/background.jpg');
+    
+    /* O caminho ../imagens/background.jpg funciona porque ele sobe uma pasta (para fora da 'css') e depois entra na pasta 'imagens' */
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    min-height: 100vh; /* Ocupa no mínimo a altura inteira da tela */
+    color: #fff;
+
+    /* Centralizando o conteúdo verticalmente e horizontalmente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px; /* Padding para telas menores */
+}
+
+.container-hero {
+    max-width: 900px;
+}
+
+.container-hero h1 {
+    font-size: 5em; /* Tamanho grande para o título principal */
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    
+    /* Degradê de cor no texto principal */
+    background: linear-gradient(to right, #f38a8a, #e65b89);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.container-hero .subtitulo {
+    font-size: 1.5em;
+    margin-top: 10px;
+    font-weight: 400;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.container-hero .descricao {
+    font-size: 1.1em;
+    margin-top: 20px;
+    max-width: 600px; /* Limita a largura do texto para melhor leitura */
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+/* BOTÕES DA SEÇÃO PRINCIPAL */
+.botoes-hero {
+    margin-top: 40px;
+}
+
+.botoes-hero button {
+    padding: 15px 35px;
+    font-size: 1em;
+    border-radius: 50px; /* Deixa os botões arredondados */
+    cursor: pointer;
+    margin: 0 10px;
+    font-weight: bold;
+    border: none;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.botao-principal {
+    background: linear-gradient(to right, #f38a8a, #e65b89);
+    color: #fff;
+}
+
+.botao-principal:hover {
+    transform: translateY(-3px); /* Efeito de "levantar" ao passar o mouse */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.botao-secundario {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.botao-secundario:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    transform: translateY(-3px);
+}
